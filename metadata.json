@@ -1,0 +1,6 @@
+{
+  "name": "CRM de Leads e Automação",
+  "description": "CRM completo integrado de leads social (Instagram), automação de WhatsApp, diagnósticos auxiliados por Inteligência Artificial, fluxo de resposta em tempo real, gerador de PDF e modo noturno automático.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

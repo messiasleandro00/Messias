@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Overwrite colors to standard Immersive UI definitions */
+  --color-neutral-950: #050507;
+  --color-neutral-900: #0a0a0e;
+  --color-neutral-850: #0d0d12;
+  --color-neutral-800: #0d0d12;
+  --color-neutral-750: #12121a;
+  --color-neutral-700: #161622;
+  --color-neutral-600: #1c1c2b;
+
+  --color-indigo-50: rgba(99, 102, 241, 0.05);
+  --color-indigo-500: #6366f1;
+  --color-indigo-600: #4f46e5;
+  --color-indigo-700: #4338ca;
+
+  --color-emerald-50: rgba(16, 185, 129, 0.05);
+  --color-emerald-500: #10b981;
+  --color-emerald-600: #059669;
+
+  --color-pink-500: #ec4899;
+}
+
+/* Custom visual additions for the Immersive UI look */
+html, body {
+  background-color: #050507;
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+  color: #e2e8f0;
+}
+
+/* Custom scrollbar styling that preserves space-saving look */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 99px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Glass effect definitions */
+.glass-panel {
+  background: rgba(13, 13, 18, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glow-btn:hover {
+  text-shadow: 0 0 8px rgba(99, 102, 241, 0.5);
+  box-shadow: 0 0 15px rgba(99, 102, 241, 0.25);
+}
+
